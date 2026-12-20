@@ -1,0 +1,82 @@
+{
+  "skills": {
+    "figma-code-connect-swiftui": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "90f7ffe54fc0f78b894a227e4db5812061185bd6daad5e12fdc583bfeb18b571",
+      "skillPath": "skills/figma-code-connect-swiftui/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "figma-swiftui-design-system": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "53b76f8cef788c0bb4b19678918dad71cdbe9cdc7e71bd609d2c6011ac4e4b57",
+      "skillPath": "skills/figma-swiftui-design-system/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swift-testing": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "467ee1f5d8de9fc59a3af3367fb832e64cc2080ecf3be9cea0cf8e04a3bfefa0",
+      "skillPath": "skills/swift-testing/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swiftui-atomic-atoms": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "20a4640a012a248cfa872d8747a5c134ffd6afb81c60a04184cbf35b6ef571d0",
+      "skillPath": "skills/swiftui-atomic-atoms/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swiftui-atomic-design": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "2f03e6d48e773581adbdc0d51dc8f79c2663917dc034280ec92dd6ab089befec",
+      "skillPath": "skills/swiftui-atomic-design/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swiftui-atomic-molecules": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "18122af9ab679bdd73ed39baef292a3f2f34092c2be9cf6e73afb4d168443a05",
+      "skillPath": "skills/swiftui-atomic-molecules/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swiftui-atomic-organisms": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "bc8aa3760cb88aca7bfcfb7fa284cbd0c27aba6c8ae9dff139b4f2e97be43cd1",
+      "skillPath": "skills/swiftui-atomic-organisms/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swiftui-atomic-templates-pages": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "33a73e6442b59eaec37311340b4c5ad9b5ca098ad1ee0a7ec1fe40365895e610",
+      "skillPath": "skills/swiftui-atomic-templates-pages/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "swiftui-native-apple-components": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "27f189c57d46fb2ea076bb698560e1f42f0640296921a78212e1b42fd85478a5",
+      "skillPath": "skills/swiftui-native-apple-components/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "xctest": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "accb28d6e09b7473555a793ac8b6ad3484e344e9ddac994c0b2411ec6daf267d",
+      "skillPath": "skills/xctest/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    },
+    "xctest-to-swift-testing-migration": {
+      "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
+      "computedHash": "b0f0923597b44a3e96f95ae51f0baf4e46052091f486f17ec9e424cb059cf295",
+      "skillPath": "skills/xctest-to-swift-testing-migration/SKILL.md",
+      "source": "andireuter/swiftui-figma-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,5 +1,12 @@
 {
   "skills": {
+    "conventional-commit": {
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "computedHash": "03c0c972e8d881f8d369f3bd4205761109feba7b770523c50bcba6f3c83e685f",
+      "skillPath": "skills/conventional-commit/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
     "figma-code-connect-swiftui": {
       "commit": "19cf0f636e72cc2c5af49b8238deb203f30e4c70",
       "computedHash": "90f7ffe54fc0f78b894a227e4db5812061185bd6daad5e12fdc583bfeb18b571",
